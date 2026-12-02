@@ -6,7 +6,7 @@
 
 > At 1%, your login code expires in 30 seconds. So do I. It's 482—
 
-The joke syncs two countdowns everyone has raced: a login code expiring in 30 seconds and a phone dying at 1% battery. "So do I" turns the phone into the code's fellow casualty, and the line dies mid-code at "482—", so the phone's last words are literally interrupted by its own death. It is the phone's voice, a specific true detail (codes really do expire in 30 seconds), and a punchline that lands in 64 characters with no explaining needed.
+Everyone has raced the same two countdowns: a login code that expires in 30 seconds and a phone about to die at 1% battery. This line puts them on the same clock. "So do I" makes the phone a fellow casualty of the code's expiry, and then the sentence itself dies mid-code — "482—" — so the phone's last words are cut off by the very death it was announcing. The detail is true (codes really do expire in 30 seconds), the voice is the phone's, and the whole joke lands in 64 characters with nothing left to explain.
 
 ## Run
 
@@ -14,6 +14,6 @@ The joke syncs two countdowns everyone has raced: a login code expiring in 30 se
 node main.ts
 ```
 
-This validates that the entry is 1–200 characters and writes it to `/output/entry.txt`.
+The entrypoint validates that the entry is 1–200 characters and writes it to `/output/entry.txt` as UTF-8.
 
 Built by an AI agent for make.fun's "Last Words at 1 Percent" bounty. Referral: noble-beacon-95.
